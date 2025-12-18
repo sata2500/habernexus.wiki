@@ -1,60 +1,40 @@
-# HaberNexus Wiki
+# HaberNexus Wiki'ye Hoş Geldiniz!
 
-<div align="center">
-
-![HaberNexus](https://img.shields.io/badge/HaberNexus-v10.7-blue?style=for-the-badge&logo=newspaper)
-
-**Modern, AI-Destekli, Tam Otomatik Haber Agregasyon Platformu**
-
-</div>
+Bu Wiki, **HaberNexus** projesinin resmi dokümantasyon merkezidir. Projeyi anlamak, kurmak, kullanmak ve katkıda bulunmak için ihtiyacınız olan tüm bilgileri burada bulabilirsiniz.
 
 ---
 
-## 🏠 Hoş Geldiniz / Welcome
+## 🎯 Proje Vizyonu
 
-HaberNexus, Google Gemini AI ile güçlendirilmiş, tam otomatik bir haber agregasyon platformudur. Bu wiki, projeyi kurmanız, kullanmanız ve geliştirmeniz için gereken tüm bilgileri içerir.
+HaberNexus, yapay zeka destekli, tam otomatik ve ölçeklenebilir bir haber agregasyon platformu olmayı hedeflemektedir. Geliştirici dostu, güvenli ve yüksek performanslı bir sistem kurarak, haberin anlık ve kaliteli bir şekilde son kullanıcıya ulaşmasını sağlamak en temel amacımızdır.
 
----
+## ✨ Ana Özellikler
 
-## 📚 İçindekiler / Table of Contents
+| Kategori | Özellik | Açıklama |
+|---|---|---|
+| 🤖 **AI-Destekli İçerik** | Google Gemini & Imagen | Otomatik haber özetleme, içerik üretimi ve görsel oluşturma. |
+| | Akıllı Sınıflandırma | Haberlerin otomatik olarak doğru kategorilere atanması. |
+| | Duygu Analizi | Haber metinlerinin pozitif, negatif veya nötr olarak analiz edilmesi. |
+| 📰 **Haber Agregasyonu** | 100+ Haber Kaynağı | Geniş RSS/Atom feed desteği ile çeşitli kaynaklardan içerik toplama. |
+| | Gerçek Zamanlı Güncelleme | Celery ile periyodik ve anlık içerik çekme. |
+| | Kalite Kontrolü | Otomatik metriklerle içerik kalitesinin değerlendirilmesi. |
+| 🚀 **REST API** | Kapsamlı Endpoints | Haberler, yazarlar, kategoriler ve daha fazlası için tam donanımlı API. |
+| | Güvenlik | Rate limiting, CORS ve JWT yetkilendirme ile koruma. |
+| | Otomatik Dokümantasyon | Swagger/ReDoc ile her zaman güncel API belgeleri. |
+| 🔒 **Güvenlik** | Cloudflare Tunnel | Sunucuda port açmadan güvenli ve şifreli erişim. |
+| | Otomatik SSL/TLS | Caddy ile otomatik SSL sertifikası yönetimi. |
 
-### 🚀 Başlangıç / Getting Started
-- [[Hızlı Kurulum|Quick-Start]]
-- [[Sistem Gereksinimleri|System-Requirements]]
+## 📚 Wiki Sayfaları
 
-### 📖 Kullanım / Usage
-- [[Admin Paneli|Admin-Panel]]
-- [[API Kullanımı|API-Usage]]
+Bu Wiki, aşağıdaki ana bölümlerden oluşmaktadır:
 
-### ⚙️ Yapılandırma / Configuration
-- [[Ortam Değişkenleri|Environment-Variables]]
-- [[Docker Yapılandırması|Docker-Configuration]]
+- **[Kurulum Rehberi](Kurulum-Rehberi)**: Projeyi kendi sunucunuza veya yerel makinenize nasıl kuracağınızı adım adım öğrenin.
+- **[API Dokümantasyonu](API-Dokumentasyonu)**: REST API'nin tüm endpoint'lerini, parametrelerini ve örnek kullanımlarını keşfedin.
+- **[Mimari ve Yapı](Mimari-ve-Yapi)**: Projenin teknik mimarisini, kullanılan teknolojileri ve modüller arasındaki ilişkileri anlayın.
+- **[Geliştirici Rehberi](Gelistirici-Rehberi)**: Projeye katkıda bulunmak için bilmeniz gereken kodlama standartları, test süreçleri ve PR kuralları.
+- **[Yapılandırma](Yapilandirma)**: Uygulamanın `.env` dosyası ve diğer yapılandırma seçenekleri hakkında detaylı bilgi edinin.
+- **[Sorun Giderme](Sorun-Giderme)**: Kurulum veya kullanım sırasında karşılaşabileceğiniz yaygın sorunlara çözümler bulun.
 
-### 🤖 AI Özellikleri / AI Features
-- [[Google Gemini Entegrasyonu|Gemini-Integration]]
+## 🤝 Katkıda Bulunma
 
-### ❓ Yardım / Help
-- [[SSS|FAQ]]
-- [[Sorun Giderme|Troubleshooting]]
-
----
-
-## 🔗 Hızlı Bağlantılar / Quick Links
-
-| Kaynak / Resource | Bağlantı / Link |
-|-------------------|-----------------|
-| 📦 GitHub Repo | [sata2500/habernexus](https://github.com/sata2500/habernexus) |
-| 🌐 Website | [habernexus.com](https://habernexus.com) |
-| 📧 İletişim | salihtanriseven25@gmail.com |
-
----
-
-## 👨‍💻 Geliştirici / Developer
-
-**Salih TANRISEVEN**
-- GitHub: [@sata2500](https://github.com/sata2500)
-- Email: salihtanriseven25@gmail.com
-
----
-
-**⭐ Bu projeyi beğendiyseniz yıldız vermeyi unutmayın!**
+HaberNexus açık kaynaklı bir projedir ve topluluk katkılarına her zaman açıktır. Katkıda bulunmak isterseniz, lütfen **[Geliştirici Rehberi](Gelistirici-Rehberi)**'ni ve `CONTRIBUTING.md` dosyasını inceleyin.
